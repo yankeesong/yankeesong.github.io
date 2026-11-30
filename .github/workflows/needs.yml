@@ -4,7 +4,7 @@ name: Bird needs snapshot
 # photographed. Each run re-pulls the last 3 days and merges into the previous
 # snapshot (see .github/scripts/needs.py), so the page never calls eBird itself.
 #
-# Trip pages (/birds/needs/mexico-city/, /birds/needs/merida/) get their own
+# Trip pages (e.g. /birds/needs/mexico-city/) get their own
 # snapshot file from this same job. They must: the publish step replaces the whole data branch, so
 # a second workflow publishing there would delete the other's file. To drop a
 # trip, delete its `trip` line and its page.
@@ -52,7 +52,6 @@ jobs:
                  [ -s "prev-$1.json" ] && cp "prev-$1.json" "out/needs-$1.json" || true; }
           }
           trip mexico-city 19.4262,-99.1867,48 "Mexico City" "the anthropology museum" America/Mexico_City
-          trip merida      20.9671,-89.6237,48 "Mérida"      "the Plaza Grande"        America/Merida
       - name: Publish to the data branch 🚀
         uses: JamesIves/github-pages-deploy-action@v4
         with:
