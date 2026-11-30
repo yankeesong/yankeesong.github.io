@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-28T03:14:04+00:00",
+ "generated_at": "2026-11-30T06:07:33+00:00",
  "stats": {
-  "species": 370,
-  "photos": 398,
-  "locations": 90,
-  "families": 67
+  "species": 397,
+  "photos": 428,
+  "locations": 91,
+  "families": 70
  },
  "locations": {
   "ADBarnesPark": {
@@ -77,6 +77,18 @@
    "lat": 37.7684,
    "lon": -122.4412,
    "display": "Buena Vista Park, San Francisco, CA",
+   "approximate": false
+  },
+  "CaminoAMisnebalam": {
+   "lat": 21.15443,
+   "lon": -89.6326,
+   "display": "Camino a Misnébalam, Progreso, Yucatán, Mexico",
+   "approximate": false
+  },
+  "CaminoCorchitoChicxulub": {
+   "lat": 21.27314,
+   "lon": -89.62854,
+   "display": "Gravel road between El Corchito and Estero de Chicxulub, Progreso, Yucatán, Mexico",
    "approximate": false
   },
   "CandlestickPointSRA": {
@@ -377,12 +389,6 @@
    "lat": 37.7562,
    "lon": -122.5102,
    "display": "Ocean Beach, San Francisco, CA",
-   "approximate": false
-  },
-  "PacificaPoliceDepartment": {
-   "lat": 37.6155,
-   "lon": -122.4848,
-   "display": "Pacifica Police Department, Pacifica, CA",
    "approximate": false
   },
   "ParqueEcologicoXochimilco": {
@@ -1475,6 +1481,23 @@
    ]
   },
   {
+   "en": "Common Ground Dove",
+   "zh": "地鸠",
+   "code": "cogdov",
+   "sciName": "Columbina passerina",
+   "family": "Pigeons and Doves",
+   "order": "Columbiformes",
+   "taxonOrder": 2267.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "cogdov-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "White-winged Dove",
    "zh": "白翅哀鸽",
    "code": "whwdov",
@@ -1526,6 +1549,40 @@
    ]
   },
   {
+   "en": "Groove-billed Ani",
+   "zh": "沟嘴犀鹃",
+   "code": "grbani",
+   "sciName": "Crotophaga sulcirostris",
+   "family": "Cuckoos",
+   "order": "Cuculiformes",
+   "taxonOrder": 3053.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "grbani-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Lesser Roadrunner",
+   "zh": "小走鹃",
+   "code": "lesroa1",
+   "sciName": "Geococcyx velox",
+   "family": "Cuckoos",
+   "order": "Cuculiformes",
+   "taxonOrder": 3063.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "lesroa1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Greater Roadrunner",
    "zh": "走鹃",
    "code": "greroa",
@@ -1539,6 +1596,40 @@
      "date": "2026-05-10",
      "location": "Henderson",
      "file": "greroa-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Common Squirrel-Cuckoo",
+   "zh": "灰腹棕鹃",
+   "code": "squcuc1",
+   "sciName": "Piaya cayana",
+   "family": "Cuckoos",
+   "order": "Cuculiformes",
+   "taxonOrder": 3247.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "squcuc1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Yellow-billed Cuckoo",
+   "zh": "黄嘴美洲鹃",
+   "code": "yebcuc",
+   "sciName": "Coccyzus americanus",
+   "family": "Cuckoos",
+   "order": "Cuculiformes",
+   "taxonOrder": 3267.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "yebcuc-0.jpg"
     }
    ]
   },
@@ -1621,8 +1712,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2026-05-29",
-     "location": "GreatMeadowsNWRConcordUnit",
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
      "file": "rthhum-0.jpg"
     }
    ]
@@ -2971,6 +3062,23 @@
    ]
   },
   {
+   "en": "American Flamingo",
+   "zh": "美洲红鹳",
+   "code": "grefla2",
+   "sciName": "Phoenicopterus ruber",
+   "family": "Flamingos",
+   "order": "Phoenicopteriformes",
+   "taxonOrder": 6858.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "grefla2-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Pied-billed Grebe",
    "zh": "斑嘴巨䴙䴘",
    "code": "pibgre",
@@ -3226,6 +3334,23 @@
    ]
   },
   {
+   "en": "Wood Stork",
+   "zh": "黑头鹮鹳",
+   "code": "woosto",
+   "sciName": "Mycteria americana",
+   "family": "Storks",
+   "order": "Ciconiiformes",
+   "taxonOrder": 7361.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "woosto-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Northern Gannet",
    "zh": "北鲣鸟",
    "code": "norgan",
@@ -3307,6 +3432,23 @@
      "date": "2023-03-13",
      "location": "Miami",
      "file": "doccor-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Neotropic Cormorant",
+   "zh": "美洲鸬鹚",
+   "code": "neocor",
+   "sciName": "Nannopterum brasilianum",
+   "family": "Cormorants and Shags",
+   "order": "Suliformes",
+   "taxonOrder": 7487.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "neocor-0.jpg"
     }
    ]
   },
@@ -3613,6 +3755,12 @@
      "date": "2026-10-10",
      "location": "GreenCayWetlands",
      "file": "blkvul-0.jpg"
+    },
+    {
+     "n": 1,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "blkvul-1.jpg"
     }
    ]
   },
@@ -3979,6 +4127,40 @@
    ]
   },
   {
+   "en": "Yucatan Woodpecker",
+   "zh": "尤卡坦啄木鸟",
+   "code": "yucwoo",
+   "sciName": "Melanerpes pygmaeus",
+   "family": "Woodpeckers",
+   "order": "Piciformes",
+   "taxonOrder": 11238.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "yucwoo-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Golden-fronted Woodpecker",
+   "zh": "金额啄木鸟",
+   "code": "gofwoo",
+   "sciName": "Melanerpes aurifrons",
+   "family": "Woodpeckers",
+   "order": "Piciformes",
+   "taxonOrder": 11254.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "gofwoo-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Red-bellied Woodpecker",
    "zh": "红腹啄木鸟",
    "code": "rebwoo",
@@ -4174,6 +4356,23 @@
      "date": "2026-09-18",
      "location": "CoronaHeightsPark",
      "file": "rempar-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Rose-throated Becard",
+   "zh": "红喉厚嘴霸鹟",
+   "code": "rotbec",
+   "sciName": "Pachyramphus aglaiae",
+   "family": "Tityras and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 16167.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "rotbec-0.jpg"
     }
    ]
   },
@@ -4422,6 +4621,74 @@
    ]
   },
   {
+   "en": "Brown-crested Flycatcher",
+   "zh": "褐冠蝇霸鹟",
+   "code": "bncfly",
+   "sciName": "Myiarchus tyrannulus",
+   "family": "Tyrant Flycatchers",
+   "order": "Passeriformes",
+   "taxonOrder": 17429.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "bncfly-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Great Kiskadee",
+   "zh": "大食蝇霸鹟",
+   "code": "grekis",
+   "sciName": "Pitangus sulphuratus",
+   "family": "Tyrant Flycatchers",
+   "order": "Passeriformes",
+   "taxonOrder": 17462.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "grekis-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Boat-billed Flycatcher",
+   "zh": "船嘴霸鹟",
+   "code": "bobfly1",
+   "sciName": "Megarynchus pitangua",
+   "family": "Tyrant Flycatchers",
+   "order": "Passeriformes",
+   "taxonOrder": 17473.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "bobfly1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Social Flycatcher",
+   "zh": "群栖短嘴霸鹟",
+   "code": "socfly1",
+   "sciName": "Myiozetetes similis",
+   "family": "Tyrant Flycatchers",
+   "order": "Passeriformes",
+   "taxonOrder": 17486.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "socfly1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Tropical Kingbird",
    "zh": "热带王霸鹟",
    "code": "trokin",
@@ -4435,6 +4702,23 @@
      "date": "2026-11-08",
      "location": "SaltPondA3W",
      "file": "trokin-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Couch's Kingbird",
+   "zh": "库氏王霸鹟",
+   "code": "coukin",
+   "sciName": "Tyrannus couchii",
+   "family": "Tyrant Flycatchers",
+   "order": "Passeriformes",
+   "taxonOrder": 17553.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "coukin-0.jpg"
     }
    ]
   },
@@ -4500,8 +4784,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2026-10-12",
-     "location": "L31WCanal",
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
      "file": "whevir-0.jpg"
     }
    ]
@@ -4622,6 +4906,23 @@
      "date": "2026-09-04",
      "location": "HurricaneRidge",
      "file": "gryjay-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Yucatan Jay",
+   "zh": "尤卡坦蓝鸦",
+   "code": "yucjay1",
+   "sciName": "Cyanocorax yucatanicus",
+   "family": "Crows, Jays, and Magpies",
+   "order": "Passeriformes",
+   "taxonOrder": 21350.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "yucjay1-0.jpg"
     }
    ]
   },
@@ -5375,6 +5676,23 @@
    ]
   },
   {
+   "en": "Yucatan Wren",
+   "zh": "尤卡坦曲嘴鹪鹩",
+   "code": "yucwre1",
+   "sciName": "Campylorhynchus yucatanicus",
+   "family": "Wrens",
+   "order": "Passeriformes",
+   "taxonOrder": 27568.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "yucwre1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "American Dipper",
    "zh": "美洲河乌",
    "code": "amedip",
@@ -5507,6 +5825,23 @@
      "date": "2026-11-11",
      "location": "ShorelineLake",
      "file": "sagthr-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Tropical Mockingbird",
+   "zh": "热带小嘲鸫",
+   "code": "tromoc",
+   "sciName": "Mimus gilvus",
+   "family": "Mockingbirds and Thrashers",
+   "order": "Passeriformes",
+   "taxonOrder": 28280.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "tromoc-0.jpg"
     }
    ]
   },
@@ -6242,6 +6577,40 @@
    ]
   },
   {
+   "en": "Hooded Oriole",
+   "zh": "巾冠拟鹂",
+   "code": "hooori",
+   "sciName": "Icterus cucullatus",
+   "family": "Troupials and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 33930.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "hooori-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Yellow-tailed Oriole",
+   "zh": "黄尾拟鹂",
+   "code": "yetori1",
+   "sciName": "Icterus mesomelas",
+   "family": "Troupials and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 33947.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "yetori1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Bullock's Oriole",
    "zh": "布氏拟鹂",
    "code": "bulori",
@@ -6255,6 +6624,46 @@
      "date": "2026-05-22",
      "location": "JosephDGrantCountyPark",
      "file": "bulori-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Orange Oriole",
+   "zh": "墨西哥橙拟鹂",
+   "code": "oraori1",
+   "sciName": "Icterus auratus",
+   "family": "Troupials and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 33984.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "oraori1-0.jpg"
+    },
+    {
+     "n": 1,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "oraori1-1.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Altamira Oriole",
+   "zh": "橙拟鹂",
+   "code": "altori",
+   "sciName": "Icterus gularis",
+   "family": "Troupials and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 33999.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "altori-0.jpg"
     }
    ]
   },
@@ -6310,6 +6719,23 @@
    ]
   },
   {
+   "en": "Bronzed Cowbird",
+   "zh": "铜色牛鹂",
+   "code": "brocow",
+   "sciName": "Molothrus aeneus",
+   "family": "Troupials and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 34065.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "brocow-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Brown-headed Cowbird",
    "zh": "褐头牛鹂",
    "code": "bnhcow",
@@ -6323,6 +6749,23 @@
      "date": "2026-05-06",
      "location": "KingsCanyonNP",
      "file": "bnhcow-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Melodious Blackbird",
+   "zh": "艳拟鹂",
+   "code": "melbla1",
+   "sciName": "Dives dives",
+   "family": "Troupials and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 34081.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "melbla1-0.jpg"
     }
    ]
   },
@@ -6425,6 +6868,23 @@
      "date": "2026-10-11",
      "location": "LoxahatcheeNWR",
      "file": "louwat-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Northern Waterthrush",
+   "zh": "黄眉灶莺",
+   "code": "norwat",
+   "sciName": "Parkesia noveboracensis",
+   "family": "New World Warblers",
+   "order": "Passeriformes",
+   "taxonOrder": 34192.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoCorchitoChicxulub",
+     "file": "norwat-0.jpg"
     }
    ]
   },
@@ -6848,8 +7308,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2026-10-31",
-     "location": "PacificaPoliceDepartment",
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
      "file": "btnwar-0.jpg"
     }
    ]
@@ -6902,6 +7362,12 @@
      "date": "2026-08-30",
      "location": "LickMillPark",
      "file": "sumtan-0.jpg"
+    },
+    {
+     "n": 1,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "sumtan-1.jpg"
     }
    ]
   },
@@ -6987,6 +7453,23 @@
      "date": "2026-05-22",
      "location": "JosephDGrantCountyPark",
      "file": "lazbun-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Indigo Bunting",
+   "zh": "靛蓝彩鹀",
+   "code": "indbun",
+   "sciName": "Passerina cyanea",
+   "family": "Cardinals and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 34862.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "indbun-0.jpg"
     }
    ]
   },
