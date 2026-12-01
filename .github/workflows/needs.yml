@@ -51,7 +51,7 @@ jobs:
             || { echo "::warning::$3 pull failed; keeping the previous snapshot"; \
                  [ -s "prev-$1.json" ] && cp "prev-$1.json" "out/needs-$1.json" || true; }
           }
-          trip mexico-city 19.4262,-99.1867,48 "Mexico City" "the anthropology museum" America/Mexico_City
+          :  # no trips right now. Example: trip mexico-city 19.4262,-99.1867,48 "Mexico City" "the anthropology museum" America/Mexico_City
       - name: Publish to the data branch 🚀
         uses: JamesIves/github-pages-deploy-action@v4
         with:
