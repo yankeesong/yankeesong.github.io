@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T06:07:33+00:00",
+ "generated_at": "2026-12-01T08:44:14+00:00",
  "stats": {
-  "species": 397,
-  "photos": 428,
-  "locations": 91,
+  "species": 400,
+  "photos": 431,
+  "locations": 92,
   "families": 70
  },
  "locations": {
@@ -101,6 +101,12 @@
    "lat": 37.4346,
    "lon": -122.0977,
    "display": "Casey Forebay, Mountain View, CA",
+   "approximate": false
+  },
+  "ChapultepecTerceraSeccion": {
+   "lat": 19.40767,
+   "lon": -99.21118,
+   "display": "Bosque de Chapultepec, Tercera Sección, Mexico City, Mexico",
    "approximate": false
   },
   "CoronaHeightsPark": {
@@ -4309,6 +4315,23 @@
    ]
   },
   {
+   "en": "Bat Falcon",
+   "zh": "食蝠隼",
+   "code": "batfal1",
+   "sciName": "Falco rufigularis",
+   "family": "Falcons and Caracaras",
+   "order": "Falconiformes",
+   "taxonOrder": 12176.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-30",
+     "location": "ChapultepecTerceraSeccion",
+     "file": "batfal1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Peregrine Falcon",
    "zh": "游隼",
    "code": "perfal",
@@ -4373,6 +4396,23 @@
      "date": "2026-11-29",
      "location": "CaminoAMisnebalam",
      "file": "rotbec-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Greater Pewee",
+   "zh": "大绿霸鹟",
+   "code": "grepew",
+   "sciName": "Contopus pertinax",
+   "family": "Tyrant Flycatchers",
+   "order": "Passeriformes",
+   "taxonOrder": 16987.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-30",
+     "location": "ChapultepecTerceraSeccion",
+     "file": "grepew-0.jpg"
     }
    ]
   },
@@ -6012,6 +6052,23 @@
      "date": "2026-05-29",
      "location": "GreatMeadowsNWRConcordUnit",
      "file": "cedwax-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Gray Silky-flycatcher",
+   "zh": "灰丝鹟",
+   "code": "grsfly1",
+   "sciName": "Ptiliogonys cinereus",
+   "family": "Silky-flycatchers",
+   "order": "Passeriformes",
+   "taxonOrder": 30124.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-30",
+     "location": "ChapultepecTerceraSeccion",
+     "file": "grsfly1-0.jpg"
     }
    ]
   },
