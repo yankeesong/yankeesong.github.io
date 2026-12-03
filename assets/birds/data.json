@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T08:44:14+00:00",
+ "generated_at": "2026-12-03T05:26:24+00:00",
  "stats": {
-  "species": 400,
-  "photos": 431,
+  "species": 401,
+  "photos": 432,
   "locations": 92,
   "families": 70
  },
@@ -1823,6 +1823,23 @@
      "date": "2026-11-27",
      "location": "AlamedaOriente",
      "file": "berhum-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Cinnamon Hummingbird",
+   "zh": "桂红蜂鸟",
+   "code": "cinhum1",
+   "sciName": "Amazilia rutila",
+   "family": "Hummingbirds",
+   "order": "Apodiformes",
+   "taxonOrder": 5137.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-11-29",
+     "location": "CaminoAMisnebalam",
+     "file": "cinhum1-0.jpg"
     }
    ]
   },
