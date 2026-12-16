@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T05:26:24+00:00",
+ "generated_at": "2026-12-16T06:23:01+00:00",
  "stats": {
-  "species": 401,
-  "photos": 432,
-  "locations": 92,
+  "species": 403,
+  "photos": 436,
+  "locations": 94,
   "families": 70
  },
  "locations": {
@@ -113,6 +113,12 @@
    "lat": 37.7648,
    "lon": -122.4393,
    "display": "Corona Heights Park, San Francisco, CA",
+   "approximate": false
+  },
+  "CorrientePointLagoon": {
+   "lat": 37.5388,
+   "lon": -122.2477,
+   "display": "Corriente Point Dr lagoon, Redwood Shores, CA",
    "approximate": false
   },
   "CoyoteHillsRegionalPark": {
@@ -479,6 +485,12 @@
    "lat": 36.4864,
    "lon": -118.5658,
    "display": "Sequoia NP, CA",
+   "approximate": false
+  },
+  "SeventhAvenuePark": {
+   "lat": 37.6291,
+   "lon": -122.4049,
+   "display": "7th Avenue Park, San Bruno, CA",
    "approximate": false
   },
   "ShorelineLake": {
@@ -1125,6 +1137,12 @@
      "date": "2026-10-15",
      "location": "YosemiteSloughRestorationArea",
      "file": "gresca-0.jpg"
+    },
+    {
+     "n": 1,
+     "date": "2026-12-13",
+     "location": "CorrientePointLagoon",
+     "file": "gresca-1.jpg"
     }
    ]
   },
@@ -1256,6 +1274,29 @@
      "date": "2026-11-14",
      "location": "ShorelineLake",
      "file": "comgol-0.jpg"
+    },
+    {
+     "n": 1,
+     "date": "2026-12-13",
+     "location": "CorrientePointLagoon",
+     "file": "comgol-1.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Barrow's Goldeneye",
+   "zh": "巴氏鹊鸭",
+   "code": "bargol",
+   "sciName": "Bucephala islandica",
+   "family": "Ducks, Geese, and Waterfowl",
+   "order": "Anseriformes",
+   "taxonOrder": 769.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-13",
+     "location": "CorrientePointLagoon",
+     "file": "bargol-0.jpg"
     }
    ]
   },
@@ -6647,6 +6688,23 @@
      "date": "2026-10-01",
      "location": "SierraVistaOpenSpacePreserve",
      "file": "wesmea-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Orchard Oriole",
+   "zh": "圃拟鹂",
+   "code": "orcori",
+   "sciName": "Icterus spurius",
+   "family": "Troupials and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 33927.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-12",
+     "location": "SeventhAvenuePark",
+     "file": "orcori-0.jpg"
     }
    ]
   },
