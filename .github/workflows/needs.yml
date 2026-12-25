@@ -4,7 +4,7 @@ name: Bird needs snapshot
 # photographed. Each run re-pulls the last 3 days and merges into the previous
 # snapshot (see .github/scripts/needs.py), so the page never calls eBird itself.
 #
-# Trip pages (e.g. /birds/needs/mexico-city/) get their own
+# Trip pages (e.g. /birds/needs/xian/) get their own
 # snapshot file from this same job. They must: the publish step replaces the whole data branch, so
 # a second workflow publishing there would delete the other's file. To drop a
 # trip, delete its `trip` line and its page.
@@ -38,7 +38,7 @@ jobs:
           EBIRD_API_KEY: ${{ secrets.EBIRD_API_KEY }}
         run: python3 .github/scripts/needs.py --prev prev.json --out out/needs.json
       - name: Pull from eBird, trips ✈️
-        # One line per trip page: 30 miles (48 km) around a point, last 7 days.
+        # One line per trip page: 30 miles (48 km) around a point, last 14 days.
         # A trip that fails must not sink the others or the home snapshot, and
         # must not lose its last good file when the data branch is replaced.
         env:
@@ -47,11 +47,11 @@ jobs:
           trip() {  # slug  lat,lng,km  name  centre  tz
             git show "origin/data:needs-$1.json" > "prev-$1.json" 2>/dev/null || : > "prev-$1.json"
             python3 .github/scripts/needs.py --prev "prev-$1.json" --out "out/needs-$1.json" \
-              --geo "$2" --name "$3" --center "$4" --tz "$5" --keep-days 7 --translate \
+              --geo "$2" --name "$3" --center "$4" --tz "$5" --keep-days 14 --translate \
             || { echo "::warning::$3 pull failed; keeping the previous snapshot"; \
                  [ -s "prev-$1.json" ] && cp "prev-$1.json" "out/needs-$1.json" || true; }
           }
-          :  # no trips right now. Example: trip mexico-city 19.4262,-99.1867,48 "Mexico City" "the anthropology museum" America/Mexico_City
+          trip xian 34.2610,108.9423,48 "Xi'an" "the Bell Tower" Asia/Shanghai
       - name: Publish to the data branch 🚀
         uses: JamesIves/github-pages-deploy-action@v4
         with:
