@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T06:23:01+00:00",
+ "generated_at": "2026-12-25T13:52:05+00:00",
  "stats": {
-  "species": 403,
-  "photos": 436,
-  "locations": 94,
-  "families": 70
+  "species": 425,
+  "photos": 459,
+  "locations": 97,
+  "families": 73
  },
  "locations": {
   "ADBarnesPark": {
@@ -192,6 +192,12 @@
    "lon": -122.2711,
    "display": "Foster City, CA",
    "approximate": false
+  },
+  "GasGroupResidencesXian": {
+   "lat": 34.3153,
+   "lon": 108.9491,
+   "display": "Gas Group Residences, Xi'an, Shaanxi, CN",
+   "approximate": true
   },
   "GlaciersNP": {
    "lat": 48.6175,
@@ -523,6 +529,12 @@
    "display": "Suzhou, Jiangsu, CN",
    "approximate": false
   },
+  "TaohuatanPark": {
+   "lat": 34.3025,
+   "lon": 109.0273,
+   "display": "Taohuatan Park, Xi'an, Shaanxi, CN",
+   "approximate": true
+  },
   "TropicalPark": {
    "lat": 25.7279,
    "lon": -80.3235,
@@ -551,6 +563,12 @@
    "lat": 34.3416,
    "lon": 108.9398,
    "display": "Xi'an, Shaanxi, CN",
+   "approximate": false
+  },
+  "XianExpoPark": {
+   "lat": 34.3237,
+   "lon": 109.0574,
+   "display": "Xi'an Expo Park, Xi'an, Shaanxi, CN",
    "approximate": false
   },
   "YamdrokLake": {
@@ -961,6 +979,12 @@
      "date": "2017-08-27",
      "location": "Huangshan",
      "file": "spbduc-0.jpg"
+    },
+    {
+     "n": 1,
+     "date": "2026-12-25",
+     "location": "XianExpoPark",
+     "file": "spbduc-1.jpg"
     }
    ]
   },
@@ -1494,6 +1518,23 @@
    ]
   },
   {
+   "en": "Oriental Turtle-Dove",
+   "zh": "山斑鸠",
+   "code": "ortdov",
+   "sciName": "Streptopelia orientalis",
+   "family": "Pigeons and Doves",
+   "order": "Columbiformes",
+   "taxonOrder": 2046.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "XianExpoPark",
+     "file": "ortdov-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Eurasian Collared-Dove",
    "zh": "灰斑鸠",
    "code": "eucdov",
@@ -1507,6 +1548,23 @@
      "date": "2026-05-07",
      "location": "DeathValleyNP",
      "file": "eucdov-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Spotted Dove",
+   "zh": "珠颈斑鸠",
+   "code": "spodov",
+   "sciName": "Spilopelia chinensis",
+   "family": "Pigeons and Doves",
+   "order": "Columbiformes",
+   "taxonOrder": 2088.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "XianExpoPark",
+     "file": "spodov-0.jpg"
     }
    ]
   },
@@ -1929,8 +1987,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2020-03-06",
-     "location": "London",
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
      "file": "commoo3-0.jpg"
     }
    ]
@@ -1963,8 +2021,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2020-01-25",
-     "location": "London",
+     "date": "2026-12-25",
+     "location": "XianExpoPark",
      "file": "eurcoo-0.jpg"
     }
    ]
@@ -3143,6 +3201,23 @@
    ]
   },
   {
+   "en": "Little Grebe",
+   "zh": "小䴙䴘",
+   "code": "litgre1",
+   "sciName": "Tachybaptus ruficollis",
+   "family": "Grebes",
+   "order": "Podicipediformes",
+   "taxonOrder": 6879.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "litgre1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Pied-billed Grebe",
    "zh": "斑嘴巨䴙䴘",
    "code": "pibgre",
@@ -3670,6 +3745,23 @@
    ]
   },
   {
+   "en": "Little Egret",
+   "zh": "白鹭",
+   "code": "litegr",
+   "sciName": "Egretta garzetta",
+   "family": "Herons, Egrets, and Bitterns",
+   "order": "Pelecaniformes",
+   "taxonOrder": 7708.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "litegr-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Green Heron",
    "zh": "绿鹭",
    "code": "grnher",
@@ -4106,6 +4198,23 @@
    ]
   },
   {
+   "en": "Common Kingfisher",
+   "zh": "普通翠鸟",
+   "code": "comkin1",
+   "sciName": "Alcedo atthis",
+   "family": "Kingfishers",
+   "order": "Coraciiformes",
+   "taxonOrder": 9981.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "comkin1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Belted Kingfisher",
    "zh": "白腹鱼狗",
    "code": "belkin1",
@@ -4238,6 +4347,23 @@
      "date": "2026-10-10",
      "location": "LoxahatcheeNWR",
      "file": "rebwoo-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Gray-capped Pygmy Woodpecker",
+   "zh": "星头啄木鸟",
+   "code": "gycwoo1",
+   "sciName": "Yungipicus canicapillus",
+   "family": "Woodpeckers",
+   "order": "Piciformes",
+   "taxonOrder": 11310.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "XianExpoPark",
+     "file": "gycwoo1-0.jpg"
     }
    ]
   },
@@ -5093,6 +5219,23 @@
    ]
   },
   {
+   "en": "Azure-winged Magpie",
+   "zh": "灰喜鹊",
+   "code": "azwmag2",
+   "sciName": "Cyanopica cyanus",
+   "family": "Crows, Jays, and Magpies",
+   "order": "Passeriformes",
+   "taxonOrder": 21489.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "GasGroupResidencesXian",
+     "file": "azwmag2-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Oriental Magpie",
    "zh": "喜鹊",
    "code": "orimag1",
@@ -5103,8 +5246,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2019-12-24",
-     "location": "Xian",
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
      "file": "orimag1-0.jpg"
     }
    ]
@@ -5242,6 +5385,23 @@
      "date": "2026-06-19",
      "location": "WindyHillOSP",
      "file": "oaktit-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Asian Tit",
+   "zh": "大山雀",
+   "code": "cintit13",
+   "sciName": "Parus cinereus",
+   "family": "Tits, Chickadees, and Titmice",
+   "order": "Passeriformes",
+   "taxonOrder": 22294.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "cintit13-0.jpg"
     }
    ]
   },
@@ -5434,6 +5594,23 @@
    ]
   },
   {
+   "en": "Light-vented Bulbul",
+   "zh": "白头鹎",
+   "code": "livbul1",
+   "sciName": "Pycnonotus sinensis",
+   "family": "Bulbuls",
+   "order": "Passeriformes",
+   "taxonOrder": 24817.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "GasGroupResidencesXian",
+     "file": "livbul1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Red-whiskered Bulbul",
    "zh": "红耳鹎",
    "code": "rewbul",
@@ -5447,6 +5624,40 @@
      "date": "2026-07-18",
      "location": "HuntingtonLibrary",
      "file": "rewbul-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Common Chiffchaff",
+   "zh": "叽喳柳莺",
+   "code": "comchi1",
+   "sciName": "Phylloscopus collybita",
+   "family": "Leaf Warblers",
+   "order": "Passeriformes",
+   "taxonOrder": 24959.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "comchi1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Black-throated Tit",
+   "zh": "红头长尾山雀",
+   "code": "blttit2",
+   "sciName": "Aegithalos concinnus",
+   "family": "Long-tailed Tits",
+   "order": "Passeriformes",
+   "taxonOrder": 25345.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "blttit2-0.jpg"
     }
    ]
   },
@@ -5485,6 +5696,23 @@
    ]
   },
   {
+   "en": "Vinous-throated Parrotbill",
+   "zh": "棕头鸦雀",
+   "code": "vitpar1",
+   "sciName": "Suthora webbiana",
+   "family": "Parrotbills",
+   "order": "Passeriformes",
+   "taxonOrder": 25616.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "vitpar1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Swinhoe's White-eye",
    "zh": "暗绿绣眼鸟",
    "code": "swiwhe1",
@@ -5498,6 +5726,23 @@
      "date": "2026-06-07",
      "location": "BolsaChicaEcologicalReserve",
      "file": "swiwhe1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "White-browed Laughingthrush",
+   "zh": "白颊噪鹛",
+   "code": "whblau1",
+   "sciName": "Pterorhinus sannio",
+   "family": "Laughingthrushes and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 26943.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "whblau1-0.jpg"
     }
    ]
   },
@@ -5825,6 +6070,40 @@
    ]
   },
   {
+   "en": "Red-billed Starling",
+   "zh": "丝光椋鸟",
+   "code": "rebsta1",
+   "sciName": "Spodiopsar sericeus",
+   "family": "Starlings",
+   "order": "Passeriformes",
+   "taxonOrder": 28031.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "XianExpoPark",
+     "file": "rebsta1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "White-cheeked Starling",
+   "zh": "灰椋鸟",
+   "code": "whcsta1",
+   "sciName": "Spodiopsar cineraceus",
+   "family": "Starlings",
+   "order": "Passeriformes",
+   "taxonOrder": 28032.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "XianExpoPark",
+     "file": "whcsta1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Gray Catbird",
    "zh": "灰嘲鸫",
    "code": "grycat",
@@ -6080,6 +6359,57 @@
    ]
   },
   {
+   "en": "Chinese Blackbird",
+   "zh": "乌鸫",
+   "code": "chibla1",
+   "sciName": "Turdus mandarinus",
+   "family": "Thrushes and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 28619.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "XianExpoPark",
+     "file": "chibla1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Dusky Thrush",
+   "zh": "斑鸫",
+   "code": "dusthr2",
+   "sciName": "Turdus eunomus",
+   "family": "Thrushes and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 28786.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "XianExpoPark",
+     "file": "dusthr2-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Naumann's Thrush",
+   "zh": "红尾斑鸫",
+   "code": "dusthr1",
+   "sciName": "Turdus naumanni",
+   "family": "Thrushes and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 28787.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "XianExpoPark",
+     "file": "dusthr1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "American Robin",
    "zh": "旅鸫",
    "code": "amerob",
@@ -6093,6 +6423,23 @@
      "date": "2026-05-05",
      "location": "SequoiaNP",
      "file": "amerob-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Hodgson's Redstart",
+   "zh": "黑喉红尾鸲",
+   "code": "hodred1",
+   "sciName": "Phoenicurus hodgsoni",
+   "family": "Old World Flycatchers",
+   "order": "Passeriformes",
+   "taxonOrder": 29823.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "hodred1-0.jpg"
     }
    ]
   },
@@ -6165,6 +6512,40 @@
    ]
   },
   {
+   "en": "Eurasian Tree Sparrow",
+   "zh": "麻雀",
+   "code": "eutspa",
+   "sciName": "Passer montanus",
+   "family": "Old World Sparrows",
+   "order": "Passeriformes",
+   "taxonOrder": 31841.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "eutspa-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Gray Wagtail",
+   "zh": "灰鹡鸰",
+   "code": "grywag",
+   "sciName": "Motacilla cinerea",
+   "family": "Wagtails and Pipits",
+   "order": "Passeriformes",
+   "taxonOrder": 31916.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "grywag-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "American Pipit",
    "zh": "北美黄腹鹨",
    "code": "amepip",
@@ -6178,6 +6559,23 @@
      "date": "2026-11-08",
      "location": "HaywardRegionalShoreline",
      "file": "amepip-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Brambling",
+   "zh": "燕雀",
+   "code": "brambl",
+   "sciName": "Fringilla montifringilla",
+   "family": "Finches, Euphonias, and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 32214.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-25",
+     "location": "TaohuatanPark",
+     "file": "brambl-0.jpg"
     }
    ]
   },
