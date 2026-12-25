@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T13:52:05+00:00",
+ "generated_at": "2026-12-25T13:54:32+00:00",
  "stats": {
   "species": 425,
-  "photos": 459,
-  "locations": 97,
+  "photos": 458,
+  "locations": 96,
   "families": 73
  },
  "locations": {
@@ -281,12 +281,6 @@
    "lat": 37.7389,
    "lon": -122.3746,
    "display": "Heron's Head Park, Bayview, San Francisco, CA",
-   "approximate": false
-  },
-  "Huangshan": {
-   "lat": 30.134,
-   "lon": 118.1656,
-   "display": "Huangshan, Anhui, CN",
    "approximate": false
   },
   "HuntingtonLibrary": {
@@ -976,15 +970,9 @@
    "photos": [
     {
      "n": 0,
-     "date": "2017-08-27",
-     "location": "Huangshan",
-     "file": "spbduc-0.jpg"
-    },
-    {
-     "n": 1,
      "date": "2026-12-25",
      "location": "XianExpoPark",
-     "file": "spbduc-1.jpg"
+     "file": "spbduc-0.jpg"
     }
    ]
   },
