@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T13:54:32+00:00",
+ "generated_at": "2026-12-26T18:22:54+00:00",
  "stats": {
-  "species": 425,
-  "photos": 458,
-  "locations": 96,
-  "families": 73
+  "species": 438,
+  "photos": 471,
+  "locations": 97,
+  "families": 76
  },
  "locations": {
   "ADBarnesPark": {
@@ -173,6 +173,12 @@
    "lat": 48.1765,
    "lon": -114.199,
    "display": "Egan Slough, Flathead County, MT",
+   "approximate": false
+  },
+  "FanchuanPark": {
+   "lat": 34.1318,
+   "lon": 108.947,
+   "display": "Fanchuan Park, Xi'an, Shaanxi, CN",
    "approximate": false
   },
   "FarallonIslands": {
@@ -2373,6 +2379,23 @@
    ]
   },
   {
+   "en": "Green Sandpiper",
+   "zh": "白腰草鹬",
+   "code": "grnsan",
+   "sciName": "Tringa ochropus",
+   "family": "Sandpipers and Allies",
+   "order": "Charadriiformes",
+   "taxonOrder": 6169.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "grnsan-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Solitary Sandpiper",
    "zh": "褐腰草鹬",
    "code": "solsan",
@@ -4006,6 +4029,23 @@
    ]
   },
   {
+   "en": "Hen Harrier",
+   "zh": "白尾鹞",
+   "code": "norhar1",
+   "sciName": "Circus cyaneus",
+   "family": "Hawks, Eagles, and Kites",
+   "order": "Accipitriformes",
+   "taxonOrder": 8382.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "norhar1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Northern Harrier",
    "zh": "北鹞",
    "code": "norhar2",
@@ -4186,6 +4226,23 @@
    ]
   },
   {
+   "en": "Common Hoopoe",
+   "zh": "戴胜",
+   "code": "hoopoe",
+   "sciName": "Upupa epops",
+   "family": "Hoopoes",
+   "order": "Bucerotiformes",
+   "taxonOrder": 9671.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "hoopoe-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Common Kingfisher",
    "zh": "普通翠鸟",
    "code": "comkin1",
@@ -4199,6 +4256,23 @@
      "date": "2026-12-25",
      "location": "TaohuatanPark",
      "file": "comkin1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Crested Kingfisher",
+   "zh": "冠鱼狗",
+   "code": "crekin1",
+   "sciName": "Megaceryle lugubris",
+   "family": "Kingfishers",
+   "order": "Coraciiformes",
+   "taxonOrder": 10368.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "crekin1-0.jpg"
     }
    ]
   },
@@ -5088,6 +5162,23 @@
    ]
   },
   {
+   "en": "Long-tailed Shrike",
+   "zh": "棕背伯劳",
+   "code": "lotshr1",
+   "sciName": "Lanius schach",
+   "family": "Shrikes",
+   "order": "Passeriformes",
+   "taxonOrder": 21167.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "lotshr1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Loggerhead Shrike",
    "zh": "呆头伯劳",
    "code": "logshr",
@@ -5424,6 +5515,23 @@
      "date": "2026-10-01",
      "location": "SierraVistaOpenSpacePreserve",
      "file": "horlar-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Plain Prinia",
+   "zh": "纯色山鹪莺",
+   "code": "plapri1",
+   "sciName": "Prinia inornata",
+   "family": "Cisticolas and Allies",
+   "order": "Passeriformes",
+   "taxonOrder": 23394.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "plapri1-0.jpg"
     }
    ]
   },
@@ -6415,6 +6523,40 @@
    ]
   },
   {
+   "en": "Red-flanked Bluetail",
+   "zh": "红胁蓝尾鸲",
+   "code": "refblu1",
+   "sciName": "Tarsiger cyanurus",
+   "family": "Old World Flycatchers",
+   "order": "Passeriformes",
+   "taxonOrder": 29682.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "refblu1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Plumbeous Redstart",
+   "zh": "红尾水鸲",
+   "code": "plured1",
+   "sciName": "Phoenicurus fuliginosus",
+   "family": "Old World Flycatchers",
+   "order": "Passeriformes",
+   "taxonOrder": 29811.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "plured1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Hodgson's Redstart",
    "zh": "黑喉红尾鸲",
    "code": "hodred1",
@@ -6428,6 +6570,23 @@
      "date": "2026-12-25",
      "location": "TaohuatanPark",
      "file": "hodred1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Daurian Redstart",
+   "zh": "北红尾鸲",
+   "code": "daured1",
+   "sciName": "Phoenicurus auroreus",
+   "family": "Old World Flycatchers",
+   "order": "Passeriformes",
+   "taxonOrder": 29841.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "daured1-0.jpg"
     }
    ]
   },
@@ -6530,6 +6689,57 @@
      "date": "2026-12-25",
      "location": "TaohuatanPark",
      "file": "grywag-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "White Wagtail",
+   "zh": "白鹡鸰",
+   "code": "whiwag",
+   "sciName": "Motacilla alba",
+   "family": "Wagtails and Pipits",
+   "order": "Passeriformes",
+   "taxonOrder": 31960.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "whiwag-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Rosy Pipit",
+   "zh": "粉红胸鹨",
+   "code": "rospip1",
+   "sciName": "Anthus roseatus",
+   "family": "Wagtails and Pipits",
+   "order": "Passeriformes",
+   "taxonOrder": 32095.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "rospip1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Water Pipit",
+   "zh": "水鹨",
+   "code": "watpip1",
+   "sciName": "Anthus spinoletta",
+   "family": "Wagtails and Pipits",
+   "order": "Passeriformes",
+   "taxonOrder": 32110.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "watpip1-0.jpg"
     }
    ]
   },
@@ -6683,6 +6893,23 @@
      "date": "2026-11-08",
      "location": "HaywardRegionalShoreline",
      "file": "laplon-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Black-faced Bunting",
+   "zh": "灰头鹀",
+   "code": "bkfbun1",
+   "sciName": "Schoeniclus spodocephalus",
+   "family": "Old World Buntings",
+   "order": "Passeriformes",
+   "taxonOrder": 33089.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-26",
+     "location": "FanchuanPark",
+     "file": "bkfbun1-0.jpg"
     }
    ]
   },
