@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:00:09+00:00",
+ "generated_at": "2026-12-29T15:15:05+00:00",
  "stats": {
   "species": 463,
   "photos": 496,
@@ -40,7 +40,7 @@
   "BayanbulakXinjiang": {
    "lat": 42.8569,
    "lon": 84.15,
-   "display": "Bayanbulak Grassland, Xinjiang, CN",
+   "display": "巴音布鲁克草原，新疆，中国",
    "approximate": false
   },
   "BaylandsNaturePreserve": {
@@ -106,7 +106,7 @@
   "ChanBaWetlandPark": {
    "lat": 34.4227,
    "lon": 109.0009,
-   "display": "Chan Ba National Wetland Park, Xi'an, Shaanxi, CN",
+   "display": "浐灞国家湿地公园，西安，陕西，中国",
    "approximate": false
   },
   "ChapultepecTerceraSeccion": {
@@ -184,7 +184,7 @@
   "FanchuanPark": {
    "lat": 34.1318,
    "lon": 108.947,
-   "display": "Fanchuan Park, Xi'an, Shaanxi, CN",
+   "display": "樊川公园，西安，陕西，中国",
    "approximate": false
   },
   "FarallonIslands": {
@@ -208,7 +208,7 @@
   "GasGroupResidencesXian": {
    "lat": 34.3153,
    "lon": 108.9491,
-   "display": "Gas Group Residences, Xi'an, Shaanxi, CN",
+   "display": "燃气集团家属院，西安，陕西，中国",
    "approximate": true
   },
   "GlaciersNP": {
@@ -274,7 +274,7 @@
   "Hangzhou": {
    "lat": 30.2741,
    "lon": 120.1551,
-   "display": "Hangzhou, Zhejiang, CN",
+   "display": "杭州，浙江，中国",
    "approximate": false
   },
   "HaywardRegionalShoreline": {
@@ -322,7 +322,7 @@
   "KunmingchiQixiPark": {
    "lat": 34.206,
    "lon": 108.7753,
-   "display": "Kunmingchi Qixi Park, Xi'an, Shaanxi, CN",
+   "display": "昆明池七夕公园，西安，陕西，中国",
    "approximate": false
   },
   "L31WCanal": {
@@ -340,7 +340,7 @@
   "LaoWeiWetlandPark": {
    "lat": 34.2533,
    "lon": 108.6189,
-   "display": "Lao-Wei Wetland Park, Xi'an, Shaanxi, CN",
+   "display": "涝渭湿地公园，西安，陕西，中国",
    "approximate": false
   },
   "LickMillPark": {
@@ -544,13 +544,13 @@
   "Suzhou": {
    "lat": 31.2989,
    "lon": 120.5853,
-   "display": "Suzhou, Jiangsu, CN",
+   "display": "苏州，江苏，中国",
    "approximate": false
   },
   "TaohuatanPark": {
    "lat": 34.3025,
    "lon": 109.0273,
-   "display": "Taohuatan Park, Xi'an, Shaanxi, CN",
+   "display": "桃花潭公园，西安，陕西，中国",
    "approximate": true
   },
   "TropicalPark": {
@@ -580,25 +580,25 @@
   "Xian": {
    "lat": 34.3416,
    "lon": 108.9398,
-   "display": "Xi'an, Shaanxi, CN",
+   "display": "西安，陕西，中国",
    "approximate": false
   },
   "XianExpoPark": {
    "lat": 34.3237,
    "lon": 109.0574,
-   "display": "Xi'an Expo Park, Xi'an, Shaanxi, CN",
+   "display": "西安世博园，西安，陕西，中国",
    "approximate": false
   },
   "XianyangLakePhase2": {
    "lat": 34.2827,
    "lon": 108.6664,
-   "display": "Xianyang Lake Wetland Park Area II, Xianyang, Shaanxi, CN",
+   "display": "咸阳湖二期细柳营，咸阳，陕西，中国",
    "approximate": true
   },
   "YamdrokLake": {
    "lat": 28.9536,
    "lon": 90.6647,
-   "display": "Yamdrok Lake, Tibet, CN",
+   "display": "羊卓雍措，西藏，中国",
    "approximate": false
   },
   "YosemiteSloughRestorationArea": {
