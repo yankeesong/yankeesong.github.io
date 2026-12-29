@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28T15:45:37+00:00",
+ "generated_at": "2026-12-29T15:00:09+00:00",
  "stats": {
-  "species": 459,
-  "photos": 492,
-  "locations": 100,
+  "species": 463,
+  "photos": 496,
+  "locations": 101,
   "families": 76
  },
  "locations": {
@@ -101,6 +101,12 @@
    "lat": 37.4346,
    "lon": -122.0977,
    "display": "Casey Forebay, Mountain View, CA",
+   "approximate": false
+  },
+  "ChanBaWetlandPark": {
+   "lat": 34.4227,
+   "lon": 109.0009,
+   "display": "Chan Ba National Wetland Park, Xi'an, Shaanxi, CN",
    "approximate": false
   },
   "ChapultepecTerceraSeccion": {
@@ -654,9 +660,26 @@
    "photos": [
     {
      "n": 0,
-     "date": "2020-01-25",
-     "location": "London",
+     "date": "2026-12-29",
+     "location": "ChanBaWetlandPark",
      "file": "gragoo-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Swan Goose",
+   "zh": "鸿雁",
+   "code": "swagoo1",
+   "sciName": "Anser cygnoides",
+   "family": "Ducks, Geese, and Waterfowl",
+   "order": "Anseriformes",
+   "taxonOrder": 282.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-29",
+     "location": "ChanBaWetlandPark",
+     "file": "swagoo1-0.jpg"
     }
    ]
   },
@@ -3750,8 +3773,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2026-12-28",
-     "location": "LaoWeiWetlandPark",
+     "date": "2026-12-29",
+     "location": "ChanBaWetlandPark",
      "file": "grecor-0.jpg"
     }
    ]
@@ -4682,6 +4705,23 @@
      "date": "2026-12-25",
      "location": "XianExpoPark",
      "file": "gycwoo1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Great Spotted Woodpecker",
+   "zh": "大斑啄木鸟",
+   "code": "grswoo",
+   "sciName": "Dendrocopos major",
+   "family": "Woodpeckers",
+   "order": "Piciformes",
+   "taxonOrder": 11426.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-29",
+     "location": "ChanBaWetlandPark",
+     "file": "grswoo-0.jpg"
     }
    ]
   },
@@ -5963,6 +6003,40 @@
    ]
   },
   {
+   "en": "Collared Finchbill",
+   "zh": "领雀嘴鹎",
+   "code": "colfin1",
+   "sciName": "Spizixos semitorques",
+   "family": "Bulbuls",
+   "order": "Passeriformes",
+   "taxonOrder": 24764.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-29",
+     "location": "ChanBaWetlandPark",
+     "file": "colfin1-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Brown-breasted Bulbul",
+   "zh": "黄臀鹎",
+   "code": "brbbul1",
+   "sciName": "Pycnonotus xanthorrhous",
+   "family": "Bulbuls",
+   "order": "Passeriformes",
+   "taxonOrder": 24814.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-29",
+     "location": "ChanBaWetlandPark",
+     "file": "brbbul1-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Light-vented Bulbul",
    "zh": "白头鹎",
    "code": "livbul1",
@@ -6466,8 +6540,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2026-12-25",
-     "location": "XianExpoPark",
+     "date": "2026-12-29",
+     "location": "ChanBaWetlandPark",
      "file": "rebsta1-0.jpg"
     }
    ]
@@ -6772,8 +6846,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2026-12-25",
-     "location": "XianExpoPark",
+     "date": "2026-12-29",
+     "location": "ChanBaWetlandPark",
      "file": "dusthr2-0.jpg"
     }
    ]
@@ -6789,8 +6863,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2026-12-25",
-     "location": "XianExpoPark",
+     "date": "2026-12-29",
+     "location": "ChanBaWetlandPark",
      "file": "dusthr1-0.jpg"
     }
    ]
@@ -6976,8 +7050,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2026-12-25",
-     "location": "TaohuatanPark",
+     "date": "2026-12-29",
+     "location": "ChanBaWetlandPark",
      "file": "grywag-0.jpg"
     }
    ]
