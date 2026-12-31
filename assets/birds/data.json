@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T15:15:05+00:00",
+ "generated_at": "2026-12-31T14:30:20+00:00",
  "stats": {
-  "species": 463,
-  "photos": 496,
-  "locations": 101,
+  "species": 464,
+  "photos": 497,
+  "locations": 102,
   "families": 76
  },
  "locations": {
@@ -575,6 +575,12 @@
    "lat": 37.3608,
    "lon": -122.2366,
    "display": "Windy Hill Open Space Preserve, CA",
+   "approximate": false
+  },
+  "XauatCaotangCampus": {
+   "lat": 34.0165,
+   "lon": 108.7496,
+   "display": "西安建筑科技大学草堂校区，西安，陕西，中国",
    "approximate": false
   },
   "Xian": {
@@ -2450,6 +2456,23 @@
      "date": "2026-05-08",
      "location": "DeathValleyNP",
      "file": "lobdow-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Eurasian Woodcock",
+   "zh": "丘鹬",
+   "code": "eurwoo",
+   "sciName": "Scolopax rusticola",
+   "family": "Sandpipers and Allies",
+   "order": "Charadriiformes",
+   "taxonOrder": 6106.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2026-12-31",
+     "location": "XauatCaotangCampus",
+     "file": "eurwoo-0.jpg"
     }
    ]
   },
