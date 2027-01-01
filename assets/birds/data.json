@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T14:30:20+00:00",
+ "generated_at": "2027-01-01T16:42:36+00:00",
  "stats": {
-  "species": 464,
-  "photos": 497,
-  "locations": 102,
+  "species": 469,
+  "photos": 502,
+  "locations": 103,
   "families": 76
  },
  "locations": {
@@ -150,6 +150,12 @@
    "lon": -122.4666,
    "display": "Crissy Field, San Francisco, CA",
    "approximate": false
+  },
+  "DaliYellowRiverWetland": {
+   "lat": 34.838,
+   "lon": 110.219,
+   "display": "大荔黄河滩湿地，渭南，陕西，中国",
+   "approximate": true
   },
   "DeathValleyNP": {
    "lat": 36.5054,
@@ -1451,6 +1457,23 @@
    ]
   },
   {
+   "en": "Smew",
+   "zh": "斑头秋沙鸭",
+   "code": "smew",
+   "sciName": "Mergellus albellus",
+   "family": "Ducks, Geese, and Waterfowl",
+   "order": "Anseriformes",
+   "taxonOrder": 773.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2027-01-01",
+     "location": "DaliYellowRiverWetland",
+     "file": "smew-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Hooded Merganser",
    "zh": "棕胁秋沙鸭",
    "code": "hoomer",
@@ -2205,6 +2228,23 @@
    ]
   },
   {
+   "en": "Common Crane",
+   "zh": "灰鹤",
+   "code": "comcra",
+   "sciName": "Grus grus",
+   "family": "Cranes",
+   "order": "Gruiformes",
+   "taxonOrder": 5756.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2027-01-01",
+     "location": "DaliYellowRiverWetland",
+     "file": "comcra-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "Black-necked Stilt",
    "zh": "黑颈长脚鹬",
    "code": "bknsti",
@@ -2232,8 +2272,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2026-12-28",
-     "location": "LaoWeiWetlandPark",
+     "date": "2027-01-01",
+     "location": "DaliYellowRiverWetland",
      "file": "pieavo1-0.jpg"
     }
    ]
@@ -2354,6 +2394,23 @@
      "date": "2026-05-24",
      "location": "MontrosePoint",
      "file": "pipplo-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Northern Lapwing",
+   "zh": "凤头麦鸡",
+   "code": "norlap",
+   "sciName": "Vanellus vanellus",
+   "family": "Plovers and Lapwings",
+   "order": "Charadriiformes",
+   "taxonOrder": 5895.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2027-01-01",
+     "location": "DaliYellowRiverWetland",
+     "file": "norlap-0.jpg"
     }
    ]
   },
@@ -3068,6 +3125,23 @@
      "date": "2026-10-11",
      "location": "GulfstreamPark",
      "file": "laugul-0.jpg"
+    }
+   ]
+  },
+  {
+   "en": "Pallas's Gull",
+   "zh": "渔鸥",
+   "code": "gbhgul2",
+   "sciName": "Ichthyaetus ichthyaetus",
+   "family": "Gulls, Terns, and Skimmers",
+   "order": "Charadriiformes",
+   "taxonOrder": 6541.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2027-01-01",
+     "location": "DaliYellowRiverWetland",
+     "file": "gbhgul2-0.jpg"
     }
    ]
   },
@@ -4834,6 +4908,23 @@
    ]
   },
   {
+   "en": "Eurasian Kestrel",
+   "zh": "红隼",
+   "code": "eurkes",
+   "sciName": "Falco tinnunculus",
+   "family": "Falcons and Caracaras",
+   "order": "Falconiformes",
+   "taxonOrder": 12073.0,
+   "photos": [
+    {
+     "n": 0,
+     "date": "2027-01-01",
+     "location": "DaliYellowRiverWetland",
+     "file": "eurkes-0.jpg"
+    }
+   ]
+  },
+  {
    "en": "American Kestrel",
    "zh": "美洲隼",
    "code": "amekes",
@@ -6121,8 +6212,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2026-12-28",
-     "location": "XianyangLakePhase2",
+     "date": "2027-01-01",
+     "location": "DaliYellowRiverWetland",
      "file": "lottit5-0.jpg"
     }
    ]
@@ -7362,8 +7453,8 @@
    "photos": [
     {
      "n": 0,
-     "date": "2026-12-28",
-     "location": "KunmingchiQixiPark",
+     "date": "2027-01-01",
+     "location": "DaliYellowRiverWetland",
      "file": "litbun-0.jpg"
     }
    ]
